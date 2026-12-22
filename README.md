@@ -22,7 +22,7 @@ The solutions focus on improving monitoring visibility, documentation accessibil
 
 ### Dashboard Preview
 
-![Safety Dashboard](safety-dashboard.png)
+![Safety Dashboard](safety-dashboard.png.png)
 
 ## 2. SOP Management Application
 
@@ -32,7 +32,7 @@ The solutions focus on improving monitoring visibility, documentation accessibil
 
 ### Application Preview
 
-![SOP Management App](sop-management-app.png)
+![SOP Management App](sop-management-app.png.png)
 
 ## 🛠️ Tools & Technologies
 
